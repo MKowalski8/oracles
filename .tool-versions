@@ -1,2 +1,3 @@
 #starknet-foundry local-build # just latest
 scarb nightly-2025-10-08
+starknet-foundry nightly-2025-10-08 # still with --experimental-oracle

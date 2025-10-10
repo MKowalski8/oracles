@@ -14,14 +14,16 @@ mod my_oracle2 {
 #[test]
 fn test_increase_oracle() {
     let value = 100;
-    let increased_value = my_oracle::calculate_increase(value).unwrap();
-    assert_eq!(increased_value, value * 2);
+    let increased_value = my_oracle::calculate_increase(value);
+    println!("Increased value: {:?}", increased_value);
+    assert_eq!(increased_value.unwrap(), value * 2);
 }
 
 #[test]
 fn test_increase_oracle2() {
     let value = 100;
-    let increased_value = my_oracle2::calculate_increase(value).unwrap().unwrap();
-    assert_eq!(increased_value, value * 2);
+    let increased_value = my_oracle2::calculate_increase(value);
+    println!("Increased value: {:?}", increased_value);
+    assert_eq!(increased_value.unwrap().unwrap(), value * 2);
 }
 
