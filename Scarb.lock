@@ -3,9 +3,9 @@ version = 1
 
 [[package]]
 name = "oracle"
-version = "0.1.0-dev.4"
+version = "1.0.0"
 source = "registry+https://scarbs.xyz/"
-checksum = "sha256:f7f8e649a21f98dbc28dbe3575016382bc1c8a28ddf0bfd6ff4cbed66c3c5fb1"
+checksum = "sha256:0439fafde693627d7c675fa7f7e38f062cbbe97dcb4ac99999b927e4a79690ee"
 
 [[package]]
 name = "oracles"
@@ -17,15 +17,15 @@ dependencies = [
 
 [[package]]
 name = "snforge_scarb_plugin"
-version = "0.49.0"
+version = "0.50.0"
 source = "registry+https://scarbs.xyz/"
-checksum = "sha256:903150f0e9542e4277d417029eea4c03af0db398b581f9f7ae3ebbdac9afc657"
+checksum = "sha256:8c29e5519362d22f2c802e4e348da846de3898cbaeac19b58aded6a009bf188e"
 
 [[package]]
 name = "snforge_std"
-version = "0.49.0"
+version = "0.50.0"
 source = "registry+https://scarbs.xyz/"
-checksum = "sha256:73d73653cc4356ec51b92a6bec9d8385b20318170c2f2ade7891e5185a0e7e64"
+checksum = "sha256:db3a9de47952c699f8f3ce649b5b01f09c1f9c170f38b3c7a8df8e50a0188e9b"
 dependencies = [
  "snforge_scarb_plugin",
 ]

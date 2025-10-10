@@ -1,0 +1,5 @@
+package example:oracle;
+
+world oracle {
+    export calculate-increase: func(x: u64) -> u64;
+}

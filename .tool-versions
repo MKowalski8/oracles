@@ -1,0 +1,2 @@
+#starknet-foundry local-build # just latest
+scarb nightly-2025-10-08
